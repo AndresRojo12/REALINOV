@@ -9,6 +9,7 @@ import {
   MessageCircle,
   Send,
 } from 'lucide-react';
+import { contactConfig } from '@/config/contact';
 
 const projectTypes = [
   'Sitio web',
@@ -22,14 +23,62 @@ const projectTypes = [
 
 export default function Contact() {
   const [submitted, setSubmitted] = useState(false);
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [errorMessage, setErrorMessage] = useState('');
 
-  const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
+
+  const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
 
-    // Formulario preparado para conectar posteriormente
-    // con un servicio de envío o API propia.
-    setSubmitted(true);
+    if (isSubmitting) return;
+
+    const form = event.currentTarget;
+    const formData = new FormData(form);
+
+    const payload = {
+      name: String(formData.get('name') ?? '').trim(),
+      company: String(formData.get('company') ?? '').trim(),
+      email: String(formData.get('email') ?? '').trim(),
+      phone: String(formData.get('phone') ?? '').trim(),
+      projectType: String(formData.get('projectType') ?? ''),
+      message: String(formData.get('message') ?? '').trim(),
+    };
+
+    setIsSubmitting(true);
+    setErrorMessage('');
+
+    try {
+      const response = await fetch('/api/contact', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(payload),
+      });
+
+      const result = await response.json();
+
+      if (!response.ok || !result.success) {
+        throw new Error(
+          result.message || 'No fue posible enviar tu solicitud.'
+        );
+      }
+
+      form.reset();
+      setSubmitted(true);
+    } catch (error) {
+      console.error('Error al enviar el formulario:', error);
+
+      setErrorMessage(
+        error instanceof Error
+          ? error.message
+          : 'Ocurrió un error al enviar tu solicitud. Inténtalo nuevamente.'
+      );
+    } finally {
+      setIsSubmitting(false);
+    }
   };
+
 
   return (
     <section
@@ -147,6 +196,48 @@ export default function Contact() {
                 </div>
               </div>
             </div>
+            <div className="mt-8 space-y-4">
+              <a
+                href={contactConfig.whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group flex items-center gap-4 rounded-2xl border border-white/10 bg-white/[0.03] p-4 transition hover:border-realinov-accent/40 hover:bg-white/[0.05]"
+              >
+                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-realinov-accent/10 text-realinov-accent">
+                  <MessageCircle className="h-5 w-5" />
+                </div>
+
+                <div>
+                  <p className="text-sm font-semibold text-white">
+                    Escríbenos por WhatsApp
+                  </p>
+
+                  <p className="mt-1 text-sm text-realinov-muted">
+                    Hablemos directamente sobre tu proyecto.
+                  </p>
+                </div>
+              </a>
+
+              <a
+                href={`mailto:${contactConfig.email}`}
+                className="group flex items-center gap-4 rounded-2xl border border-white/10 bg-white/[0.03] p-4 transition hover:border-realinov-primary/40 hover:bg-white/[0.05]"
+              >
+                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-realinov-primary/10 text-realinov-primary">
+                  <Mail className="h-5 w-5" />
+                </div>
+
+                <div>
+                  <p className="text-sm font-semibold text-white">
+                    Escríbenos por correo
+                  </p>
+
+                  <p className="mt-1 text-sm text-realinov-muted">
+                    {contactConfig.email}
+                  </p>
+                </div>
+              </a>
+            </div>
+
           </motion.div>
 
           {/* Form */}
@@ -171,14 +262,16 @@ export default function Contact() {
                 </h3>
 
                 <p className="mt-3 max-w-md text-sm leading-7 text-realinov-muted">
-                  Gracias por compartir tu proyecto. En la siguiente etapa
-                  conectaremos este formulario con el canal de comunicación
-                  correspondiente.
+                  Gracias por contactar a REALINOV. Hemos recibido tu solicitud y
+                  revisaremos la información para dar seguimiento a tu proyecto.
                 </p>
 
                 <button
                   type="button"
-                  onClick={() => setSubmitted(false)}
+                  onClick={() => {
+                    setSubmitted(false);
+                    setErrorMessage('');
+                  }}
                   className="mt-7 text-sm font-semibold text-realinov-accent transition-colors hover:text-white"
                 >
                   Enviar otra solicitud
@@ -310,13 +403,23 @@ export default function Contact() {
                     className="w-full resize-none rounded-xl border border-white/[0.08] bg-realinov-background px-4 py-3.5 text-sm leading-6 text-realinov-foreground outline-none transition-all placeholder:text-realinov-muted/60 focus:border-realinov-primary focus:ring-2 focus:ring-realinov-primary/10"
                   />
                 </div>
+                {errorMessage && (
+                  <p
+                    role="alert"
+                    className="rounded-xl border border-red-500/20 bg-red-500/10 px-4 py-3 text-sm text-red-300"
+                  >
+                    {errorMessage}
+                  </p>
+                )}
 
                 {/* Submit */}
                 <button
                   type="submit"
-                  className="group flex w-full items-center justify-center gap-2 rounded-xl bg-realinov-primary px-6 py-4 text-sm font-semibold text-white transition-all duration-300 hover:bg-realinov-primary/90 hover:shadow-lg hover:shadow-realinov-primary/20"
+                  disabled={isSubmitting}
+                  className="group flex w-full items-center justify-center gap-2 rounded-xl bg-realinov-primary px-6 py-4 text-sm font-semibold text-white transition-all duration-300 hover:bg-realinov-primary/90 hover:shadow-lg hover:shadow-realinov-primary/20 disabled:cursor-not-allowed disabled:opacity-60"
                 >
-                  Enviar solicitud
+                  {isSubmitting ? 'Enviando solicitud...' : 'Enviar solicitud'}
+
                   <Send
                     size={17}
                     className="transition-transform duration-300 group-hover:translate-x-1"
@@ -350,11 +453,19 @@ export default function Contact() {
           </p>
 
           <a
-            href="mailto:contacto@realinov.co"
-            className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-realinov-accent transition-colors hover:text-white"
+            href={`mailto:${contactConfig.email}`}
+            className="transition-colors hover:text-white"
           >
-            realinovbussines@gmail.com
-            <ArrowRight size={16} />
+            {contactConfig.email}
+          </a>
+          <a
+            href={contactConfig.whatsappUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center gap-2 transition-colors hover:text-white"
+          >
+            <MessageCircle className="h-4 w-4" />
+            WhatsApp
           </a>
         </motion.div>
       </div>

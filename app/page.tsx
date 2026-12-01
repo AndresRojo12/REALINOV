@@ -12,6 +12,7 @@ import Technology from '@/components/sections/Technology';
 import About from '@/components/sections/About';
 import Contact from '@/components/sections/Contact';
 import Footer from '@/components/layout/Footer';
+import WhatsAppButton from '@/components/ui/WhatsAppButton';
 
 export default function Home() {
   return (
@@ -28,6 +29,7 @@ export default function Home() {
       <About />
       <Contact />
       <Footer />
+      <WhatsAppButton />
     </main>
   );
 }

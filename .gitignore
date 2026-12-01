@@ -1,5 +1,10 @@
-node_modules
-dist
-.next
+node_modules/
+dist/
+.next/
+out/
+
 .env
-.vscode
+.env.*
+!.env.example
+
+.vscode/

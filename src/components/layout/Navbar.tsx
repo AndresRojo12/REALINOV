@@ -5,6 +5,7 @@ import Image from 'next/image';
 import { Menu, X, ArrowUpRight } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import logo from '../../images/rn (1).png';
+import { contactConfig } from '@/config/contact';
 
 const navigation = [
   { name: 'Soluciones', href: '#soluciones' },
