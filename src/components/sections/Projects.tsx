@@ -9,13 +9,14 @@ import {
   ShoppingCart,
 } from 'lucide-react';
 
+
 const projects = [
   {
     number: '01',
     title: 'Market Pro',
     category: 'Software empresarial',
     description:
-      'Sistema de facturación e inventario diseñado para centralizar operaciones comerciales y facilitar la gestión del negocio.',
+      'Sistema de facturación e inventario que centraliza la gestión comercial, organiza la información de productos y facilita el control de las operaciones de un negocio.',
     technologies: ['FastAPI', 'React', 'PostgreSQL', 'Electron'],
     icon: FileText,
   },
@@ -24,7 +25,7 @@ const projects = [
     title: 'Men & Women Gym',
     category: 'Aplicación web y móvil',
     description:
-      'Plataforma para la gestión de un gimnasio, orientada a organizar clientes, operaciones y la experiencia digital de los usuarios.',
+      'Plataforma digital para la gestión de gimnasios, diseñada para organizar la información de clientes y apoyar la administración de los servicios y procesos del negocio.',
     technologies: ['NestJS', 'React Native', 'PostgreSQL', 'TypeORM'],
     icon: Dumbbell,
   },
@@ -33,7 +34,7 @@ const projects = [
     title: 'API Días Hábiles Colombia',
     category: 'API e integración',
     description:
-      'API especializada para consultar y calcular días hábiles en Colombia, pensada para integrarse con diferentes aplicaciones y procesos.',
+      'API REST para consultar y calcular días hábiles en Colombia, facilitando la integración de esta funcionalidad en aplicaciones, sistemas empresariales y procesos administrativos.',
     technologies: ['Node.js', 'Express', 'REST API'],
     icon: BarChart3,
   },
@@ -42,11 +43,12 @@ const projects = [
     title: 'E-commerce & Marketplace',
     category: 'Comercio digital',
     description:
-      'Soluciones digitales orientadas a la publicación de productos, gestión comercial y creación de experiencias de compra en línea.',
+      'Plataforma de comercio digital orientada a gestionar productos y facilitar su publicación y comercialización mediante experiencias de compra en línea.',
     technologies: ['Node.js', 'React', 'PostgreSQL', 'Cloud'],
     icon: ShoppingCart,
   },
 ];
+
 
 export default function Projects() {
   return (
@@ -78,9 +80,11 @@ export default function Projects() {
           </h2>
 
           <p className="mt-6 text-base leading-8 text-realinov-muted sm:text-lg">
-            Estos proyectos representan diferentes formas en las que aplicamos
-            tecnología para resolver necesidades concretas y construir
-            productos digitales.
+            Conoce algunos de nuestros proyectos de desarrollo de software y
+            soluciones tecnológicas. Creamos sistemas empresariales, aplicaciones,
+            APIs y plataformas digitales orientadas a resolver necesidades
+            concretas, optimizar procesos y facilitar la transformación digital
+            de los negocios.
           </p>
         </motion.div>
 
@@ -184,8 +188,8 @@ export default function Projects() {
           className="mt-14 text-center"
         >
           <p className="text-base text-realinov-muted">
-            ¿Tienes una idea o un problema que quieres convertir en una
-            solución digital?
+            ¿Necesitas desarrollar un sistema empresarial, una aplicación o una
+            plataforma digital para tu negocio?
           </p>
 
           <a

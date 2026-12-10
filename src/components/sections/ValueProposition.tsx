@@ -14,21 +14,21 @@ const pillars = [
     icon: BrainCircuit,
     title: 'Entendemos',
     description:
-      'Analizamos tu operación, tus objetivos y los problemas que realmente necesitan solución.',
+      'Analizamos los procesos, necesidades y objetivos de tu empresa para identificar oportunidades de mejora y definir la solución tecnológica adecuada.',
   },
   {
     number: '02',
     icon: Hammer,
     title: 'Construimos',
     description:
-      'Diseñamos y desarrollamos una solución alineada con las necesidades reales de tu negocio.',
+      'Diseñamos y desarrollamos software a medida, aplicaciones e integraciones utilizando tecnologías adecuadas para cada proyecto.',
   },
   {
     number: '03',
     icon: RefreshCw,
     title: 'Evolucionamos',
     description:
-      'Acompañamos la solución para que pueda crecer junto con tu empresa y sus nuevos desafíos.',
+      'Brindamos acompañamiento técnico para mantener, mejorar y ampliar las soluciones a medida que cambian las necesidades de tu empresa.',
   },
 ];
 
@@ -59,8 +59,7 @@ export default function ValueProposition() {
             </h2>
 
             <p className="mt-6 max-w-xl text-base leading-7 text-realinov-muted sm:text-lg sm:leading-8">
-              La tecnología es el medio. El verdadero objetivo es mejorar la
-              forma en que funciona tu empresa.
+              En REALINOV entendemos que cada empresa tiene procesos, desafíos y objetivos diferentes. Por eso, desarrollamos software a medida y soluciones tecnológicas que responden a necesidades concretas, optimizan operaciones y ayudan a impulsar el crecimiento de cada negocio.
             </p>
 
             <div className="mt-8 flex items-center gap-3 text-sm font-medium text-white">
@@ -68,7 +67,7 @@ export default function ValueProposition() {
                 <ArrowRight size={16} />
               </span>
 
-              Tecnología diseñada alrededor de tu negocio.
+              Soluciones tecnológicas alineadas con tus objetivos empresariales.
             </div>
           </motion.div>
 

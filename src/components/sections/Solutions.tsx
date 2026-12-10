@@ -107,9 +107,7 @@ export default function Solutions() {
           </h2>
 
           <p className="mt-6 max-w-2xl text-base leading-7 text-realinov-muted sm:text-lg sm:leading-8">
-            No ofrecemos tecnología por ofrecerla. Diseñamos la combinación
-            adecuada de herramientas para resolver una necesidad concreta y
-            generar valor para tu empresa.
+            Ofrecemos servicios de desarrollo de software a medida en Antioquia y Colombia. Creamos sitios web, aplicaciones empresariales, plataformas digitales y soluciones de automatización e inteligencia artificial, adaptadas a las necesidades y objetivos de cada negocio.
           </p>
         </motion.div>
 

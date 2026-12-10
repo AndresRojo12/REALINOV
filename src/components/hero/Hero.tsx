@@ -141,9 +141,11 @@ export default function Hero() {
                 sm:leading-8
               "
             >
-              Diseñamos y desarrollamos soluciones digitales que ayudan a las
-              empresas a optimizar sus procesos, conectar con sus clientes y
-              crecer.
+              Desarrollamos software a medida, aplicaciones web y móviles,
+              plataformas empresariales y soluciones de automatización e
+              inteligencia artificial para empresas que buscan optimizar sus
+              procesos y crecer. Desde Antioquia, Colombia, impulsamos la
+              transformación digital de los negocios.
             </motion.p>
 
             {/* CTAs */}

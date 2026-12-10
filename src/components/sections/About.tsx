@@ -13,25 +13,25 @@ const values = [
   {
     title: 'Innovación',
     description:
-      'Buscamos nuevas formas de utilizar la tecnología para crear soluciones útiles y relevantes.',
+      'Exploramos tecnologías y nuevas ideas para desarrollar soluciones digitales que aporten valor y respondan a desafíos empresariales reales.',
     icon: Lightbulb,
   },
   {
     title: 'Orientación al cliente',
     description:
-      'Escuchamos y entendemos el negocio antes de proponer una solución.',
+      'Comprendemos las necesidades, objetivos y procesos de cada empresa antes de diseñar y desarrollar una solución tecnológica.',
     icon: Users,
   },
   {
     title: 'Calidad',
     description:
-      'Construimos soluciones pensando en estabilidad, seguridad, rendimiento y evolución.',
+      'Aplicamos buenas prácticas de desarrollo para construir software seguro, funcional, estable, mantenible y preparado para evolucionar.',
     icon: Target,
   },
   {
     title: 'Evolución',
     description:
-      'Creemos que una solución digital debe poder crecer junto con el negocio.',
+      'Impulsamos la mejora continua de las soluciones tecnológicas para acompañar el crecimiento y los cambios de cada negocio.',
     icon: Eye,
   },
 ];
@@ -66,21 +66,15 @@ export default function About() {
             </h2>
 
             <p className="mt-6 text-base leading-8 text-realinov-muted sm:text-lg">
-              REALINOV nace con una idea sencilla: la tecnología debe ayudar a
-              las empresas a resolver problemas reales, mejorar sus procesos y
-              encontrar nuevas oportunidades de crecimiento.
+              REALINOV es una empresa de soluciones tecnológicas enfocada en ayudar a pequeñas y medianas empresas a resolver problemas, optimizar procesos y aprovechar las oportunidades que ofrece la transformación digital
             </p>
 
             <p className="mt-5 text-base leading-8 text-realinov-muted sm:text-lg">
-              Combinamos desarrollo de software, automatización, datos e
-              inteligencia artificial para crear soluciones digitales
-              adaptadas a las necesidades de cada negocio.
+              Nos especializamos en el desarrollo de software a medida, aplicaciones web y móviles, plataformas empresariales, APIs, automatización de procesos e inteligencia artificial. Creamos herramientas digitales adaptadas a las necesidades reales de cada negocio.
             </p>
 
             <p className="mt-5 text-base leading-8 text-realinov-muted sm:text-lg">
-              Nuestra visión es construir relaciones de largo plazo con
-              empresas que quieran evolucionar, utilizando la tecnología como
-              una herramienta estratégica para crecer.
+              Desde Colombia, trabajamos para convertir necesidades empresariales en soluciones tecnológicas funcionales, escalables y sostenibles, construyendo relaciones de confianza con empresas que buscan innovar y crecer.
             </p>
 
             <a
@@ -134,10 +128,7 @@ export default function About() {
                 <div className="mt-8 h-px bg-gradient-to-r from-realinov-primary/40 via-realinov-accent/30 to-transparent" />
 
                 <p className="mt-7 text-sm leading-7 text-realinov-muted sm:text-base">
-                  Empezamos construyendo soluciones para necesidades reales,
-                  con la visión de crecer junto a nuestros clientes y formar
-                  con el tiempo un equipo capaz de abordar proyectos
-                  tecnológicos cada vez más grandes.
+                  Nuestra visión es crecer junto a nuestros clientes, consolidándonos como una empresa de desarrollo de software y soluciones tecnológicas reconocida por la calidad de sus proyectos, la innovación y su compromiso con las necesidades empresariales. Buscamos construir un equipo capaz de desarrollar soluciones cada vez más completas y contribuir a la transformación digital de las empresas.
                 </p>
 
                 {/* Concept */}

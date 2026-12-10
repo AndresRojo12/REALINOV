@@ -14,35 +14,35 @@ const steps = [
     number: '01',
     title: 'Entendemos',
     description:
-      'Conocemos tu negocio, tus procesos, tus objetivos y el problema que quieres resolver.',
+      'Analizamos tu negocio, sus procesos y objetivos para identificar necesidades y oportunidades de mejora tecnológica.',
     icon: Search,
   },
   {
     number: '02',
     title: 'Diseñamos',
     description:
-      'Convertimos la necesidad en una estrategia y definimos la solución tecnológica más adecuada.',
+      'Definimos los requisitos, la arquitectura y la estrategia de desarrollo de software que mejor responde a las necesidades de tu empresa.',
     icon: Lightbulb,
   },
   {
     number: '03',
     title: 'Construimos',
     description:
-      'Desarrollamos la solución con una arquitectura pensada para ser segura, escalable y mantenible.',
+      'Desarrollamos software a medida, aplicaciones web y móviles e integraciones con criterios de seguridad, escalabilidad y mantenimiento.',
     icon: Code2,
   },
   {
     number: '04',
     title: 'Implementamos',
     description:
-      'Ponemos la solución en funcionamiento, integramos los servicios necesarios y acompañamos su puesta en marcha.',
+      'Desplegamos la solución tecnológica, configuramos los servicios necesarios y acompañamos su puesta en funcionamiento.',
     icon: Rocket,
   },
   {
     number: '05',
     title: 'Evolucionamos',
     description:
-      'Medimos, mejoramos y adaptamos la solución a medida que las necesidades de tu negocio cambian.',
+      'Evaluamos el funcionamiento de la solución, realizamos mejoras y adaptamos el software a las nuevas necesidades de tu negocio.',
     icon: TrendingUp,
   },
 ];
@@ -77,8 +77,7 @@ export default function Process() {
           </h2>
 
           <p className="mt-6 text-base leading-8 text-realinov-muted sm:text-lg">
-            Trabajamos de forma estructurada para que cada decisión tecnológica
-            tenga un propósito claro dentro de tu negocio.
+            Aplicamos una metodología de trabajo estructurada para analizar las necesidades de tu empresa, diseñar soluciones de software a medida, desarrollar e implementar herramientas tecnológicas y acompañar su evolución.
           </p>
         </motion.div>
 

@@ -109,9 +109,10 @@ export default function Contact() {
           </h2>
 
           <p className="mt-6 text-base leading-8 text-realinov-muted sm:text-lg">
-            No necesitas tener definida la solución tecnológica. Cuéntanos
-            qué está pasando en tu negocio y analizaremos contigo el mejor
-            camino.
+            ¿Buscas desarrollar software a medida, crear una aplicación,
+            automatizar procesos o mejorar la gestión de tu empresa? Cuéntanos
+            qué necesitas y analizaremos contigo una solución tecnológica
+            alineada con tus objetivos.
           </p>
         </motion.div>
 
@@ -127,17 +128,15 @@ export default function Contact() {
           >
             <div>
               <p className="text-sm font-semibold uppercase tracking-[0.2em] text-realinov-accent">
-                Empecemos por el problema
+                Soluciones para tu empresa
               </p>
 
               <h3 className="mt-5 text-2xl font-bold leading-relaxed text-realinov-foreground sm:text-3xl">
-                Una conversación puede ser el primer paso para encontrar una
-                solución.
+                Conversemos sobre el próximo paso de tu negocio.
               </h3>
 
               <p className="mt-5 text-sm leading-7 text-realinov-muted sm:text-base">
-                Cuéntanos sobre tu empresa, proyecto o necesidad. Revisaremos
-                la información y definiremos contigo los siguientes pasos.
+                Cuéntanos qué procesos quieres mejorar, qué problema necesitas resolver o qué solución digital deseas desarrollar. Evaluaremos tus necesidades para definir el camino adecuado.
               </p>
             </div>
 
@@ -156,7 +155,7 @@ export default function Contact() {
                   </p>
 
                   <p className="mt-1 text-xs text-realinov-muted">
-                    Entendemos tu necesidad antes de proponer.
+                    Analizamos tus necesidades antes de diseñar una solución.
                   </p>
                 </div>
               </div>
@@ -172,7 +171,7 @@ export default function Contact() {
                   </p>
 
                   <p className="mt-1 text-xs text-realinov-muted">
-                    Definimos el camino según el proyecto.
+                    Identificamos las alternativas tecnológicas adecuadas.
                   </p>
                 </div>
               </div>
@@ -191,7 +190,7 @@ export default function Contact() {
                   </p>
 
                   <p className="mt-1 text-xs text-realinov-muted">
-                    Tecnología con un propósito claro.
+                    Soluciones enfocadas en los objetivos de tu empresa.
                   </p>
                 </div>
               </div>
@@ -213,7 +212,7 @@ export default function Contact() {
                   </p>
 
                   <p className="mt-1 text-sm text-realinov-muted">
-                    Hablemos directamente sobre tu proyecto.
+                    Hablemos sobre tu proyecto o necesidad empresarial.
                   </p>
                 </div>
               </a>
@@ -258,12 +257,13 @@ export default function Contact() {
                 </div>
 
                 <h3 className="mt-6 text-2xl font-bold text-realinov-foreground">
-                  Información recibida
+                  Información recibida correctamente
                 </h3>
 
                 <p className="mt-3 max-w-md text-sm leading-7 text-realinov-muted">
-                  Gracias por contactar a REALINOV. Hemos recibido tu solicitud y
-                  revisaremos la información para dar seguimiento a tu proyecto.
+                  Gracias por contactar a REALINOV. Revisaremos los detalles de tu
+                  proyecto y nos pondremos en contacto contigo para conversar sobre
+                  los siguientes pasos.
                 </p>
 
                 <button
@@ -286,7 +286,7 @@ export default function Contact() {
                       htmlFor="name"
                       className="mb-2 block text-sm font-medium text-realinov-foreground"
                     >
-                      Nombre
+                      Nombre completo
                     </label>
 
                     <input
@@ -305,14 +305,14 @@ export default function Contact() {
                       htmlFor="company"
                       className="mb-2 block text-sm font-medium text-realinov-foreground"
                     >
-                      Empresa
+                      Empresa o negocio
                     </label>
 
                     <input
                       id="company"
                       name="company"
                       type="text"
-                      placeholder="Nombre de tu empresa"
+                      placeholder="Nombre de tu empresa o negocio"
                       className="w-full rounded-xl border border-white/[0.08] bg-realinov-background px-4 py-3.5 text-sm text-realinov-foreground outline-none transition-all placeholder:text-realinov-muted/60 focus:border-realinov-primary focus:ring-2 focus:ring-realinov-primary/10"
                     />
                   </div>
@@ -363,7 +363,7 @@ export default function Contact() {
                     htmlFor="projectType"
                     className="mb-2 block text-sm font-medium text-realinov-foreground"
                   >
-                    ¿Qué necesitas?
+                    ¿Qué solución tecnológica necesitas?
                   </label>
 
                   <select
@@ -391,7 +391,7 @@ export default function Contact() {
                     htmlFor="message"
                     className="mb-2 block text-sm font-medium text-realinov-foreground"
                   >
-                    Cuéntanos sobre tu necesidad
+                    Describe tu proyecto o necesidad
                   </label>
 
                   <textarea
@@ -399,7 +399,7 @@ export default function Contact() {
                     name="message"
                     required
                     rows={6}
-                    placeholder="¿Qué problema quieres resolver? Cuéntanos brevemente qué hace tu empresa y qué necesitas mejorar."
+                    placeholder="Cuéntanos qué hace tu empresa, qué problema quieres resolver y qué te gustaría mejorar o desarrollar."
                     className="w-full resize-none rounded-xl border border-white/[0.08] bg-realinov-background px-4 py-3.5 text-sm leading-6 text-realinov-foreground outline-none transition-all placeholder:text-realinov-muted/60 focus:border-realinov-primary focus:ring-2 focus:ring-realinov-primary/10"
                   />
                 </div>
@@ -448,8 +448,9 @@ export default function Contact() {
           </p>
 
           <p className="mt-2 text-sm text-realinov-muted">
-            También podemos comenzar la conversación por el canal que te
-            resulte más cómodo.
+            También puedes contactarnos directamente para conversar sobre
+            desarrollo de software, aplicaciones, automatización y soluciones
+            tecnológicas para tu empresa.
           </p>
 
           <a

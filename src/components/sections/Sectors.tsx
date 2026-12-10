@@ -130,9 +130,7 @@ export default function Sectors() {
           </h2>
 
           <p className="mt-6 text-base leading-8 text-realinov-muted sm:text-lg">
-            No todos los negocios funcionan igual. Diseñamos soluciones
-            teniendo en cuenta tus procesos, tus clientes y la forma en que
-            realmente opera tu empresa.
+            Desarrollamos soluciones tecnológicas para empresas de diferentes sectores en Antioquia y Colombia. Analizamos las necesidades de cada negocio para crear software a medida, aplicaciones empresariales y herramientas digitales que optimicen procesos, mejoren la gestión y faciliten su crecimiento.
           </p>
         </motion.div>
 
@@ -195,8 +193,7 @@ export default function Sectors() {
           </p>
 
           <p className="mt-2 text-sm leading-7 text-realinov-muted">
-            No hay problema. Analizamos tu operación y encontramos la mejor
-            forma de aplicar tecnología a tus necesidades.
+            Desarrollamos soluciones de software adaptadas a los procesos, objetivos y necesidades de tu empresa, independientemente de su actividad económica.
           </p>
 
           <a

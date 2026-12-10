@@ -12,68 +12,75 @@ import {
   Workflow,
 } from 'lucide-react';
 
+
 const technologies = [
   {
     name: 'Backend & APIs',
     description:
-      'Servicios robustos y APIs diseñadas para conectar aplicaciones, procesos y datos.',
+      'Desarrollamos servicios backend y APIs REST para conectar aplicaciones, gestionar información y construir sistemas empresariales.',
     technologies: ['Node.js', 'NestJS', 'Express', 'Python', 'FastAPI'],
     icon: Code2,
   },
   {
     name: 'Frontend & Apps',
     description:
-      'Interfaces modernas, rápidas y adaptadas a las necesidades de cada producto digital.',
+      'Creamos interfaces y aplicaciones web y móviles modernas, adaptables y enfocadas en ofrecer una buena experiencia de usuario.',
     technologies: ['React', 'Next.js', 'TypeScript', 'Tailwind CSS', 'React Native'],
     icon: Layers3,
   },
   {
     name: 'Datos',
     description:
-      'Arquitecturas para almacenar, consultar y transformar información de forma eficiente.',
+      'Implementamos soluciones de almacenamiento, consulta y procesamiento de datos para organizar información y facilitar su análisis.',
     technologies: ['PostgreSQL', 'MongoDB', 'SQL', 'Pandas', 'NumPy'],
     icon: Database,
   },
   {
     name: 'IA & Automatización',
     description:
-      'Inteligencia artificial y automatización aplicadas a procesos donde realmente generan valor.',
+      'Exploramos e integramos inteligencia artificial, procesamiento de lenguaje natural y automatización para optimizar procesos empresariales.',
     technologies: ['IA Generativa', 'NLP', 'Agentes IA', 'n8n', 'Integraciones'],
     icon: BrainCircuit,
   },
   {
     name: 'Cloud & Deployment',
     description:
-      'Implementación y despliegue de soluciones con una infraestructura preparada para crecer.',
+      'Configuramos y desplegamos aplicaciones en entornos cloud, buscando disponibilidad, rendimiento y capacidad de crecimiento.',
     technologies: ['AWS', 'Render', 'Docker', 'CI/CD', 'Cloud'],
     icon: Cloud,
   },
   {
     name: 'Calidad & Seguridad',
     description:
-      'Buenas prácticas para construir software mantenible, seguro y preparado para evolucionar.',
+      'Aplicamos buenas prácticas de desarrollo, control de versiones, autenticación y pruebas para mejorar la calidad y seguridad del software.',
     technologies: ['Git', 'GitHub', 'JWT', 'OAuth 2.0', 'Testing'],
     icon: ShieldCheck,
   },
 ];
 
+
+
 const principles = [
   {
     title: 'Arquitectura',
-    description: 'Pensamos cómo debe funcionar la solución antes de construirla.',
+    description:
+      'Diseñamos estructuras de software organizadas y mantenibles, de acuerdo con los requisitos de cada proyecto.',
     icon: GitBranch,
   },
   {
     title: 'Integración',
-    description: 'Conectamos sistemas, servicios y datos para eliminar silos.',
+    description:
+      'Conectamos aplicaciones, APIs, plataformas y bases de datos para facilitar el intercambio de información.',
     icon: Workflow,
   },
   {
     title: 'Escalabilidad',
-    description: 'Construimos pensando en las necesidades actuales y futuras.',
+    description:
+      'Desarrollamos soluciones preparadas para adaptarse al crecimiento y a las nuevas necesidades de cada empresa.',
     icon: Layers3,
   },
 ];
+
 
 export default function Technology() {
   return (
@@ -105,9 +112,10 @@ export default function Technology() {
           </h2>
 
           <p className="mt-6 text-base leading-8 text-realinov-muted sm:text-lg">
-            Utilizamos herramientas modernas y diferentes tecnologías según
-            las necesidades de cada solución. No existe un stack único para
-            todos los problemas.
+            Seleccionamos tecnologías y herramientas de desarrollo de software
+            según los objetivos de cada proyecto. Combinamos herramientas para
+            crear aplicaciones web y móviles, APIs, sistemas empresariales,
+            soluciones de gestión de datos y procesos de automatización.
           </p>
         </motion.div>
 
@@ -229,11 +237,11 @@ export default function Technology() {
           className="mx-auto mt-16 max-w-4xl text-center"
         >
           <p className="text-lg leading-8 text-realinov-muted sm:text-xl">
-            Elegimos la tecnología según{' '}
+            Seleccionamos las herramientas de desarrollo según{' '}
             <span className="font-semibold text-realinov-foreground">
-              el problema que necesitamos resolver
+              las necesidades y objetivos de cada empresa
             </span>
-            , no al contrario.
+            , para construir soluciones tecnológicas que aporten valor.
           </p>
         </motion.div>
       </div>

@@ -15,28 +15,28 @@ const problems = [
     icon: Clock3,
     title: 'Procesos manuales',
     description:
-      'Tareas repetitivas que consumen tiempo y aumentan el riesgo de errores.',
+      'Tareas administrativas y operativas repetitivas que consumen tiempo, generan errores y reducen la productividad de tu empresa.',
   },
   {
     number: '02',
     icon: TrendingUp,
     title: 'Dificultad para crecer',
     description:
-      'Procesos y herramientas que funcionan hoy, pero limitan el crecimiento mañana.',
+      'Herramientas y procesos que no se adaptan al crecimiento del negocio y dificultan ampliar las operaciones de manera eficiente.',
   },
   {
     number: '03',
     icon: Layers3,
     title: 'Falta de organización',
     description:
-      'Información dispersa, sistemas desconectados y poca visibilidad sobre el negocio.',
+      'Información dispersa, sistemas sin integración y dificultades para centralizar datos y controlar los procesos empresariales.',
   },
   {
     number: '04',
     icon: AlertCircle,
     title: 'Tecnología que ya no encaja',
     description:
-      'Herramientas que dejaron de responder a las necesidades reales de la empresa.',
+      'Sistemas y herramientas tecnológicas que se han quedado cortos frente a las necesidades actuales de tu empresa.',
   },
 ];
 
@@ -72,9 +72,7 @@ export default function Problems() {
           </h2>
 
           <p className="mt-6 text-base leading-7 text-realinov-muted sm:text-lg sm:leading-8">
-            Antes de pensar en tecnología, entendemos qué está frenando a tu
-            empresa. Porque una buena solución no empieza con una herramienta;
-            empieza con una necesidad.
+            Identificamos los desafíos que afectan la productividad, organización y crecimiento de tu empresa. Analizamos tus procesos y necesidades antes de proponer soluciones de software, automatización e integración tecnológica que aporten valor real a tu negocio.
           </p>
         </motion.div>
 
