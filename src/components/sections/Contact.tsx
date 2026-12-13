@@ -9,6 +9,7 @@ import {
   MessageCircle,
   Send,
 } from 'lucide-react';
+import { FaWhatsapp } from 'react-icons/fa';
 import { contactConfig } from '@/config/contact';
 
 const projectTypes = [
@@ -203,7 +204,7 @@ export default function Contact() {
                 className="group flex items-center gap-4 rounded-2xl border border-white/10 bg-white/[0.03] p-4 transition hover:border-realinov-accent/40 hover:bg-white/[0.05]"
               >
                 <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-realinov-accent/10 text-realinov-accent">
-                  <MessageCircle className="h-5 w-5" />
+                  <FaWhatsapp className="h-5 w-5" aria-hidden="true" />
                 </div>
 
                 <div>
@@ -465,7 +466,7 @@ export default function Contact() {
             rel="noopener noreferrer"
             className="flex items-center gap-2 transition-colors hover:text-white"
           >
-            <MessageCircle className="h-4 w-4" />
+            <FaWhatsapp className="h-4 w-4" aria-hidden="true" />
             WhatsApp
           </a>
         </motion.div>

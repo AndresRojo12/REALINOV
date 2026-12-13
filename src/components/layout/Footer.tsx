@@ -1,6 +1,6 @@
 'use client';
 
-import { ArrowUpRight, Mail, MapPin, MessageCircle } from 'lucide-react';
+import { ArrowUpRight, Mail, MapPin } from 'lucide-react';
 import Image from 'next/image';
 import logo from '../../images/rn (1).png';
 import { contactConfig } from '@/config/contact';
